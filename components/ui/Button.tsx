@@ -10,6 +10,7 @@ type Variant =
   | "dark"
   | "outline"
   | "outline-ink"
+  | "outline-on-dark"
   | "outline-on-gold"
   | "ghost";
 
@@ -18,6 +19,7 @@ const variantClass: Record<Variant, string> = {
   dark: "btn-dark",
   outline: "btn-outline",
   "outline-ink": "btn-outline-ink",
+  "outline-on-dark": "btn-outline-on-dark",
   "outline-on-gold": "btn-outline-on-gold",
   ghost: "btn-ghost",
 };

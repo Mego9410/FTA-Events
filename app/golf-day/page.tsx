@@ -1,4 +1,5 @@
-import { Flag, Gift, Heart, MapPin, Sun } from "lucide-react";
+import { Flag, Gift, MapPin, Sun } from "lucide-react";
+import Image from "next/image";
 import { EventCard } from "@/components/cards/Cards";
 import { Button } from "@/components/ui/Button";
 import {
@@ -10,6 +11,7 @@ import {
 } from "@/components/sections/VisualSections";
 import { Container, Section } from "@/components/sections/Section";
 import { buildMetadata } from "@/lib/metadata";
+import { ALTERNATIVES_LOGO } from "@/lib/links";
 import { WIX_EVENTS } from "@/lib/wix-links";
 
 export const metadata = buildMetadata({
@@ -72,10 +74,16 @@ export default function GolfDayPage() {
       <Section>
         <Container>
           <InfoTileGrid>
-            <InfoTile
-              icon={<Heart size={24} strokeWidth={1.75} />}
-              title="Supporting"
-            >
+            <InfoTile title="Supporting">
+              <div className="alternatives-logo">
+                <Image
+                  src={ALTERNATIVES_LOGO}
+                  alt="Alternatives"
+                  width={320}
+                  height={64}
+                  className="alternatives-logo__img"
+                />
+              </div>
               <p>Registered Charity Number: 1100024</p>
               <p className="mt-2">
                 All proceeds support Alternatives — offering life-changing emotional and
@@ -124,8 +132,8 @@ export default function GolfDayPage() {
       </ImagePanel>
 
       <ImagePanel
-        image="charitySupport"
-        imageAlt="Hands joined together in support"
+        logoSrc={ALTERNATIVES_LOGO}
+        imageAlt="Alternatives logo"
         eyebrow="Our charity partner"
         title="All proceeds to Alternatives"
         reverse

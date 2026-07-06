@@ -54,7 +54,8 @@ export function PageHero({
 }
 
 type ImagePanelProps = {
-  image: ImageKey;
+  image?: ImageKey;
+  logoSrc?: string;
   imageAlt: string;
   eyebrow?: string;
   title: string;
@@ -66,6 +67,7 @@ type ImagePanelProps = {
 
 export function ImagePanel({
   image,
+  logoSrc,
   imageAlt,
   eyebrow,
   title,
@@ -78,12 +80,17 @@ export function ImagePanel({
     <section className={cn("image-panel-section", band && "band")}>
       <div className="container">
         <div className={cn("image-panel", reverse && "image-panel--reverse")}>
-          <div className="image-panel__media">
+          <div
+            className={cn(
+              "image-panel__media",
+              logoSrc && "image-panel__media--logo",
+            )}
+          >
             <Image
-              src={IMAGES[image]}
+              src={logoSrc ?? IMAGES[image!]}
               alt={imageAlt}
               fill
-              className="object-cover"
+              className={logoSrc ? "object-contain p-10" : "object-cover"}
               sizes="(max-width: 980px) 100vw, 50vw"
             />
             <div className="image-panel__frame" aria-hidden />

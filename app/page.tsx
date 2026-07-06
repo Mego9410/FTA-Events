@@ -43,7 +43,7 @@ export default function HomePage() {
                 <Button href="/buyersmasterclass" variant="primary">
                   Explore Masterclass
                 </Button>
-                <Button href="/sellers-seminar" variant="outline-ink" className="!text-white !border-white/80 hover:!bg-white hover:!text-[var(--ink)]">
+                <Button href="/sellers-seminar" variant="outline-on-dark">
                   Exit Strategy Seminar
                 </Button>
               </div>

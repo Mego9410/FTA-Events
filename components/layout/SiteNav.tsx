@@ -4,8 +4,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { Button } from "@/components/ui/Button";
-import { WHATSAPP_URL } from "@/lib/links";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
@@ -26,12 +24,6 @@ export function SiteNav() {
       document.body.style.overflow = "";
     };
   }, [menuOpen]);
-
-  const bookNowHref = pathname.startsWith("/sellers-seminar")
-    ? "/sellers-seminar/book-now"
-    : pathname.startsWith("/golf-day")
-      ? "/golf-day"
-      : "/buyersmasterclass/book-now";
 
   return (
     <header className="nav">
@@ -64,28 +56,6 @@ export function SiteNav() {
         </nav>
 
         <div className="nav-actions">
-          <a
-            className="wa-chip hidden sm:inline-flex"
-            href={WHATSAPP_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="WhatsApp"
-          >
-            <Image
-              src="/assets/icons/whatsapp-yellow-white-circle-icon.svg"
-              alt=""
-              width={34}
-              height={34}
-            />
-          </a>
-          <Button
-            href={bookNowHref}
-            variant="outline-ink"
-            showArrow
-            className="hidden min-[480px]:inline-flex"
-          >
-            Book Now
-          </Button>
           <button
             type="button"
             className="btn btn-ghost lg:hidden"
@@ -114,9 +84,6 @@ export function SiteNav() {
                 {link.label}
               </Link>
             ))}
-            <Button href={bookNowHref} variant="primary" showArrow className="mt-2 w-fit">
-              Book Now
-            </Button>
           </nav>
         </div>
       )}

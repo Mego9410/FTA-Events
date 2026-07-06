@@ -39,7 +39,7 @@ export default function MasterclassHomePage() {
         <Button href="/buyersmasterclass/book-now" variant="primary">
           Book Now
         </Button>
-        <Button href="/buyersmasterclass/the-masterclass" variant="outline-ink" className="!text-white !border-white/70 hover:!bg-white hover:!text-[var(--ink)]">
+        <Button href="/buyersmasterclass/the-masterclass" variant="outline-on-dark">
           View Curriculum
         </Button>
       </PageHero>

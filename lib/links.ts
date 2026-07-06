@@ -11,6 +11,8 @@ export const WHATSAPP_URL =
 export const CHARITY_WELLS_ON_WHEELS =
   "https://www.ft-associates.com/making-a-difference/";
 
+export const ALTERNATIVES_LOGO = "/assets/alternatives-logo.png";
+
 export const SOCIAL_LINKS = {
   facebook: "https://www.facebook.com/FrankTaylorandAssociates",
   instagram: "https://www.instagram.com/franktaylorassoc/",

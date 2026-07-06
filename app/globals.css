@@ -171,6 +171,10 @@ body {
   box-shadow: var(--shadow-lg);
 }
 
+.image-panel__media--logo {
+  background: #000;
+}
+
 .image-panel__frame {
   position: absolute;
   inset: 0;
@@ -241,6 +245,21 @@ body {
   font-size: 15px;
   line-height: 1.6;
   color: var(--fg-2);
+}
+
+.alternatives-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  border-radius: var(--r-md);
+  padding: 18px 20px;
+}
+
+.alternatives-logo__img {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
 }
 
 /* ── Gold CTA band ── */
