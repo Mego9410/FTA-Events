@@ -29,6 +29,12 @@ img{max-width:100%;display:block}
 .nav-link:hover{color:var(--gold-deep)}
 .nav-link .caret{height:6px;opacity:.8}
 .nav-actions{display:flex;align-items:center;gap:16px}
+.nav-menu-toggle{display:inline-flex}
+.mobile-nav{display:block}
+@media (min-width:981px){
+  .nav-menu-toggle{display:none}
+  .mobile-nav{display:none}
+}
 .wa-chip img{width:34px;height:34px}
 
 /* ---------------- HERO ---------------- */
@@ -149,10 +155,10 @@ img{max-width:100%;display:block}
   .promo-row,.contact-grid,.about{grid-template-columns:1fr}
   .footer-inner{grid-template-columns:1fr}
   .hero-title{font-size:40px}
+  .nav-links{display:none}
 }
 @media (max-width:600px){
   .grid-3,.grid-4,.story-row,.footer-cols{grid-template-columns:1fr}
-  .nav-links{display:none}
   .search-row{flex-wrap:wrap}
 }
 

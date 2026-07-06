@@ -25,6 +25,17 @@ export function SiteNav() {
     };
   }, [menuOpen]);
 
+  useEffect(() => {
+    const closeOnDesktop = () => {
+      if (window.matchMedia("(min-width: 981px)").matches) {
+        setMenuOpen(false);
+      }
+    };
+    closeOnDesktop();
+    window.addEventListener("resize", closeOnDesktop);
+    return () => window.removeEventListener("resize", closeOnDesktop);
+  }, []);
+
   return (
     <header className="nav">
       <div className="nav-inner container">
@@ -38,7 +49,7 @@ export function SiteNav() {
           />
         </Link>
 
-        <nav className="nav-links hidden lg:flex" aria-label="Main">
+        <nav className="nav-links" aria-label="Main">
           {NAV_LINKS.map((link) => (
             <Link
               key={link.href}
@@ -58,7 +69,7 @@ export function SiteNav() {
         <div className="nav-actions">
           <button
             type="button"
-            className="btn btn-ghost lg:hidden"
+            className="btn btn-ghost nav-menu-toggle"
             aria-expanded={menuOpen}
             aria-controls="mobile-nav"
             onClick={() => setMenuOpen((o) => !o)}
@@ -71,7 +82,7 @@ export function SiteNav() {
       {menuOpen && (
         <div
           id="mobile-nav"
-          className="border-t border-[var(--border)] bg-white px-6 py-5 lg:hidden"
+          className="mobile-nav border-t border-[var(--border)] bg-white px-6 py-5"
         >
           <nav className="flex flex-col gap-4" aria-label="Mobile">
             {NAV_LINKS.map((link) => (
