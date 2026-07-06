@@ -41,7 +41,7 @@ export default function HomePage() {
               </p>
               <div className="home-hero-wrap__actions">
                 <Button href="/buyersmasterclass" variant="primary">
-                  Explore Masterclass
+                  Buyers Masterclass
                 </Button>
                 <Button href="/sellers-seminar" variant="outline-on-dark">
                   Exit Strategy Seminar
